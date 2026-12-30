@@ -1,0 +1,2 @@
+<web-view wx:if="{{gameUrl}}" src="{{gameUrl}}"></web-view>
+<view wx:else class="page"><view class="title">精灵食堂</view><view class="subtitle">正在准备厨房，稍后再来看看吧。</view></view>

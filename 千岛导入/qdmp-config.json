@@ -1,0 +1,27 @@
+{
+  "appId": "echob8whk7khcb7fb6f6",
+  "backend": {
+    "environments": {
+      "development": {
+        "baseUrl": "",
+        "routingHeaders": {}
+      },
+      "production": {
+        "baseUrl": "",
+        "routingHeaders": {}
+      }
+    }
+  },
+  "mongodb": {
+    "environments": {
+      "development": {
+        "uri": "",
+        "database": ""
+      },
+      "production": {
+        "uri": "",
+        "database": ""
+      }
+    }
+  }
+}
